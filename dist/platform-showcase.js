@@ -23,7 +23,7 @@
           .join('');
         return `<details class="platform-example" name="fluent-platform-example">
         <summary><strong>${name} 运行示例</strong><span>${runtime}</span></summary>
-        <figure>${screenshots}<figcaption>0.8.1 工作台 · 点击截图查看原尺寸</figcaption></figure>
+        <figure>${screenshots}<figcaption>0.8.2 工作台 · 点击截图查看原尺寸</figcaption></figure>
       </details>`;
       })
       .join('');
@@ -34,7 +34,7 @@
         <ul class="platform-branches">${nodes}</ul>
       </div>
       <div class="platform-examples">${examples}</div>
-      <p class="platform-source"><a href="https://github.com/XDDXMT/FluentPy/actions/runs/45631276069">
+      <p class="platform-source"><a href="https://github.com/XDDXMT/FluentPy/actions/runs/46634216349">
         查看各平台的截图与构建记录
       </a></p>
     </div>`;

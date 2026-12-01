@@ -1170,7 +1170,8 @@ sys.exit(app.exec())""",
                     ],
                 },
                 paragraphs=[
-                    "0.8.1 增加 Linux、macOS 的系统字体、原生边框和用户数据目录适配，CI 分别编译 C 扩展、检查 Python 回退和独立安装包。macOS / Wayland 默认保留系统窗口装饰；云母、屏幕取色、媒体格式与窗口管理仍以系统能力为准。"
+                    "0.8.2 修复 Qt 6.12 下数值框文字被裁切、Windows 自定义标题栏操作后的画面错位、开启云母时的系统强调色覆盖，以及展开卡片的纵向抖动和标题高亮断层。",
+                    "0.8.1 增加 Linux、macOS 的系统字体、原生边框和用户数据目录适配，CI 分别编译 C 扩展、检查 Python 回退和独立安装包。macOS / Wayland 默认保留系统窗口装饰；云母、屏幕取色、媒体格式与窗口管理仍以系统能力为准。",
                 ],
                 links=[
                     {"label": "后端诊断与源码编译", "page": "performance"},
@@ -1208,7 +1209,7 @@ python -m venv .venv
         "跨平台使用",
         "Windows, Linux and macOS",
         "快速入门",
-        "在 Linux 或 macOS 上安装组件库、运行工作台，并了解各系统的窗口装饰、取色和媒体差异。此页对应 FluentPy 0.8.1 的源码与构建。",
+        f"在 Linux 或 macOS 上安装组件库、运行工作台，并了解各系统的窗口装饰、取色和媒体差异。此页对应 FluentPy {VERSION} 的源码与构建。",
         [],
         [
             section(
@@ -1339,7 +1340,7 @@ python scripts/build_workbench.py --output dist/workbench/local""",
             section(
                 "requirements",
                 "开始使用需要什么环境？",
-                "需要 Python 3.10+ 和与系统匹配的 PySide6。使用 pip install fluentpy-qt 时会安装默认 Qt 依赖。0.8.1 的自动检查涵盖 Windows、Linux、Intel Mac 和 Apple Silicon Mac。",
+                "需要 Python 3.10+ 和与系统匹配的 PySide6。使用 pip install fluentpy-qt 时会安装默认 Qt 依赖。自动检查涵盖 Windows、Linux、Intel Mac 和 Apple Silicon Mac。",
                 paragraphs=[
                     f"建议安装到独立虚拟环境。文档对应源码 {VERSION}，可在 PyPI 发布页核对实际可安装的发行版。",
                 ],
@@ -4321,7 +4322,7 @@ data = {
     "api": api,
     "icons": icons,
     "iconCategories": icon_categories,
-    "sourceDate": "2026-11-25",
+    "sourceDate": "2026-12-01",
     "version": VERSION,
     "previewVersion": preview_version,
     "animatedPreviews": ANIMATED_PREVIEWS,
